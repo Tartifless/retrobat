@@ -27200,8 +27200,12 @@ msgid "SCREEN ROTATION"
 msgstr "ROTATION DE L'ÉCRAN"
 
 msgctxt "game_options"
-msgid "Rotate the Windows display of the playfield screen while playing, restored on exit (Visual Pinball 10.8 and later)."
-msgstr "Fait pivoter l'affichage Windows de l'écran du plateau pendant la partie. L'orientation initiale est rétablie à la fermeture (Visual Pinball 10.8 et versions ultérieures)."
+msgid "Rotate the Windows display of the playfield screen while playing, restored on exit."
+msgstr "Fait pivoter l'affichage Windows de l'écran du plateau pendant la partie. L'orientation initiale est rétablie à la fermeture."
+
+msgctxt "game_options"
+msgid "LANDSCAPE (0 DEGREES)"
+msgstr "PAYSAGE (0 DEGRÉ)"
 
 msgctxt "game_options"
 msgid "PORTRAIT (90 DEGREES)"
@@ -29874,3 +29878,135 @@ msgstr "Utilise les réglages par jeu enregistrés dans l'interface d'Eden. Ils 
 msgctxt "game_options"
 msgid "Patch the game to 16:9 with xbased's widescreen database, when the game is in it. Needs the WIDESCREEN option."
 msgstr "Passe le jeu en 16:9 avec la base écran large d'xbased, si le jeu y figure. Nécessite l'option ÉCRAN LARGE."
+
+msgctxt "game_options"
+msgid "MULTICOLOR PALETTE"
+msgstr "PALETTE MULTICOLORE"
+
+msgctxt "game_options"
+msgid "COLOR GRADIENT"
+msgstr "DÉGRADÉ DE COULEURS"
+
+msgctxt "game_options"
+msgid "TINT COLOR"
+msgstr "COULEUR DE TEINTE"
+
+msgctxt "game_options"
+msgid "USE COLOR PACKS"
+msgstr "UTILISER LES PACKS DE COULEURS"
+
+msgctxt "game_options"
+msgid "MULTICOLOR"
+msgstr "MULTICOLORE"
+
+msgctxt "game_options"
+msgid "GRADIENT"
+msgstr "DÉGRADÉ"
+
+msgctxt "game_options"
+msgid "TINT"
+msgstr "TEINTE"
+
+msgctxt "game_options"
+msgid "ARCADE"
+msgstr "ARCADE"
+
+msgctxt "game_options"
+msgid "NEON"
+msgstr "NÉON"
+
+msgctxt "game_options"
+msgid "FIRE AND LEAF"
+msgstr "FEU ET FEUILLE"
+
+msgctxt "game_options"
+msgid "TROPICAL"
+msgstr "TROPICAL"
+
+msgctxt "game_options"
+msgid "RETRO PC"
+msgstr "PC RÉTRO"
+
+msgctxt "game_options"
+msgid "JADE"
+msgstr "JADE"
+
+msgctxt "game_options"
+msgid "OCEAN"
+msgstr "OCÉAN"
+
+msgctxt "game_options"
+msgid "EMBER"
+msgstr "BRAISE"
+
+msgctxt "game_options"
+msgid "FROST"
+msgstr "GIVRE"
+
+msgctxt "game_options"
+msgid "LCD GREEN"
+msgstr "LCD VERT"
+
+msgctxt "game_options"
+msgid "LCD GREEN DARK"
+msgstr "LCD VERT FONCÉ"
+
+msgctxt "game_options"
+msgid "SUPER WARM"
+msgstr "TRÈS CHAUD"
+
+msgctxt "game_options"
+msgid "PAPER"
+msgstr "PAPIER"
+
+msgctxt "game_options"
+msgid "MINT"
+msgstr "MENTHE"
+
+msgctxt "game_options"
+msgid "LAVENDER"
+msgstr "LAVANDE"
+
+msgctxt "game_options"
+msgid "CORAL"
+msgstr "CORAIL"
+
+msgctxt "game_options"
+msgid "ANAGLYPH GREEN MAGENTA"
+msgstr "ANAGLYPHE VERT MAGENTA"
+
+msgctxt "game_options"
+msgid "SIDE BY SIDE (3D TV)"
+msgstr "CÔTE À CÔTE (TV 3D)"
+
+msgctxt "game_options"
+msgid "OVER-UNDER (3D TV)"
+msgstr "HAUT-BAS (TV 3D)"
+
+msgctxt "game_options"
+msgid "CROSS-EYED"
+msgstr "VISION CROISÉE"
+
+msgctxt "game_options"
+msgid "PER GAME: the game's color pack, or the colors that suit it best. AUTO: each element colored automatically. MULTICOLOR: one color per shade. GRADIENT and TINT: colored brightness, TINT RED is the original look."
+msgstr "PAR JEU : le pack de couleurs du jeu, ou les couleurs qui lui vont le mieux. AUTO : chaque élément colorisé automatiquement. MULTICOLORE : une couleur par nuance. DÉGRADÉ et TEINTE : luminosité colorisée, TEINTE ROUGE donne le rendu d'origine."
+
+msgctxt "game_options"
+msgid "Used when COLOR MODE is MULTICOLOR."
+msgstr "Utilisée quand MODE COULEUR est sur MULTICOLORE."
+
+msgctxt "game_options"
+msgid "Used when COLOR MODE is GRADIENT."
+msgstr "Utilisé quand MODE COULEUR est sur DÉGRADÉ."
+
+msgctxt "game_options"
+msgid "Used when COLOR MODE is TINT."
+msgstr "Utilisée quand MODE COULEUR est sur TEINTE."
+
+msgctxt "game_options"
+msgid "Hand-painted colors of the games that have a pack (AUTO and MULTICOLOR). A .vbcp file next to the game, or in the vboycolor folder of the bios folder, replaces the built-in pack."
+msgstr "Couleurs peintes à la main des jeux qui ont un pack (AUTO et MULTICOLORE). Un fichier .vbcp à côté du jeu, ou dans le dossier vboycolor du dossier bios, remplace le pack intégré."
+
+msgctxt "game_options"
+msgid "NO shows the left eye image only. Anaglyph needs 3D glasses of the same colors. Side by side and over-under are for VR headsets and 3D displays, 3D TV for the TV's own 3D mode, cross-eyed for viewing without glasses. Bezels are disabled except with NO and anaglyph."
+msgstr "NON affiche seulement l'image de l'œil gauche. L'anaglyphe demande des lunettes 3D des mêmes couleurs. Le côte à côte et le haut-bas servent aux casques de réalité virtuelle et aux écrans 3D, TV 3D au mode 3D du téléviseur, la vision croisée à regarder sans lunettes. Les bezels sont désactivés sauf avec NON et l'anaglyphe."
