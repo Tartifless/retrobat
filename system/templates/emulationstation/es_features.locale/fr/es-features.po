@@ -30010,3 +30010,63 @@ msgstr "Couleurs peintes à la main des jeux qui ont un pack (AUTO et MULTICOLOR
 msgctxt "game_options"
 msgid "NO shows the left eye image only. Anaglyph needs 3D glasses of the same colors. Side by side and over-under are for VR headsets and 3D displays, 3D TV for the TV's own 3D mode, cross-eyed for viewing without glasses. Bezels are disabled except with NO and anaglyph."
 msgstr "NON affiche seulement l'image de l'œil gauche. L'anaglyphe demande des lunettes 3D des mêmes couleurs. Le côte à côte et le haut-bas servent aux casques de réalité virtuelle et aux écrans 3D, TV 3D au mode 3D du téléviseur, la vision croisée à regarder sans lunettes. Les bezels sont désactivés sauf avec NON et l'anaglyphe."
+
+msgctxt "game_options"
+msgid "Disables controller rumble. By default, the core simulates rumble from the game sounds."
+msgstr "Désactive les vibrations de la manette. Par défaut, le core simule des vibrations d'après les sons du jeu."
+
+msgctxt "game_options"
+msgid "Greenscale"
+msgstr "Niveaux de vert"
+
+msgctxt "game_options"
+msgid "Hokage Orange"
+msgstr "Orange Hokage"
+
+msgctxt "game_options"
+msgid "Labo Fawn"
+msgstr "Fauve Labo"
+
+msgctxt "game_options"
+msgid "Legendary Super Saiyan"
+msgstr "Super Saiyan légendaire"
+
+msgctxt "game_options"
+msgid "Microvision"
+msgstr "Microvision"
+
+msgctxt "game_options"
+msgid "Million Live Gold"
+msgstr "Or Million Live"
+
+msgctxt "game_options"
+msgid "Odyssey Gold"
+msgstr "Or Odyssey"
+
+msgctxt "game_options"
+msgid "Shiny Sky Blue"
+msgstr "Bleu ciel brillant"
+
+msgctxt "game_options"
+msgid "Slime Blue"
+msgstr "Bleu Slime"
+
+msgctxt "game_options"
+msgid "TI-83"
+msgstr "TI-83"
+
+msgctxt "game_options"
+msgid "Travel Wood"
+msgstr "Bois de voyage"
+
+msgctxt "game_options"
+msgid "Virtual Boy"
+msgstr "Virtual Boy"
+
+msgctxt "game_options"
+msgid "TV-Link"
+msgstr "TV-Link"
+
+msgctxt "game_options"
+msgid "TV-Link Inverted"
+msgstr "TV-Link inversé"
