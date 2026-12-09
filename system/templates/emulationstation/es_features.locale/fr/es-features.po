@@ -9495,10 +9495,6 @@ msgid "Enabled by default."
 msgstr "Activé par défaut."
 
 msgctxt "game_options"
-msgid "Disables joypad rumble, by default rumble is only enabled when game and controller are compatible."
-msgstr "Désactiver les vibrations, par défaut elles ne sont activées que lorsque le jeu est compatible."
-
-msgctxt "game_options"
 msgid "RESOLUTION SCALE THRESHOLD"
 msgstr "SEUIL DE MISE À L'ÉCHELLE"
 
@@ -30070,3 +30066,11 @@ msgstr "TV-Link"
 msgctxt "game_options"
 msgid "TV-Link Inverted"
 msgstr "TV-Link inversé"
+
+msgctxt "game_options"
+msgid "Type of Electron to emulate, default to Electron 64."
+msgstr "Modèle d'Electron à émuler, par défaut Electron 64."
+
+msgctxt "game_options"
+msgid "ELECTRON 64 (default)"
+msgstr "ELECTRON 64 (par défaut)"
