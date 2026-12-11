@@ -27228,20 +27228,24 @@ msgid "TABLE VIEW"
 msgstr "VUE DU FLIPPER"
 
 msgctxt "game_options"
-msgid "View setup used by the table. AUTO follows SCREEN SETUP: desktop for one landscape screen, full single screen for one vertical screen, cabinet for multiple screens (desktop when SCREEN SETUP is not set)."
-msgstr "Mode d'affichage utilisé par le flipper. AUTO suit la configuration des écrans : bureau avec un seul écran en paysage, plein écran unique avec un seul écran en portrait, mode borne avec plusieurs écrans (mode bureau si aucune configuration des écrans n'est définie)."
+msgid "View setup used by the table. DESKTOP / FULL SINGLE SCREEN uses the full single screen view of the tables that have one. AUTO follows SCREEN SETUP: cabinet for multiple screens, desktop / full single screen otherwise."
+msgstr "Mode d'affichage utilisé par le flipper. BUREAU / PLEIN ÉCRAN SUR UN SEUL ÉCRAN utilise la vue plein écran unique des flippers qui en ont une. AUTO suit la configuration des écrans : mode borne avec plusieurs écrans, bureau / plein écran sur un seul écran sinon."
 
 msgctxt "game_options"
 msgid "DESKTOP"
 msgstr "BUREAU"
 
 msgctxt "game_options"
+msgid "DESKTOP / FULL SINGLE SCREEN"
+msgstr "BUREAU / PLEIN ÉCRAN SUR UN SEUL ÉCRAN"
+
+msgctxt "game_options"
 msgid "CABINET"
 msgstr "BORNE"
 
 msgctxt "game_options"
-msgid "FULL SINGLE SCREEN"
-msgstr "PLEIN ÉCRAN SUR UN SEUL ÉCRAN"
+msgid "DESKTOP (NO FULL SINGLE SCREEN)"
+msgstr "BUREAU (SANS PLEIN ÉCRAN SUR UN SEUL ÉCRAN)"
 
 msgctxt "game_options"
 msgid "SCREEN SETUP"
