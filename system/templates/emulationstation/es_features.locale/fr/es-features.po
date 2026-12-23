@@ -30218,3 +30218,11 @@ msgstr "RÉGION DE LA CARTE"
 msgctxt "game_options"
 msgid "Region stored in the Chihiro board. Some games show their text in English on a USA or Export board."
 msgstr "Région enregistrée dans la carte Chihiro. Certains jeux affichent leurs textes en anglais sur une carte USA ou Export."
+
+msgctxt "game_options"
+msgid "INTERNET (WITHOUT RYULDN)"
+msgstr "INTERNET (SANS RYULDN)"
+
+msgctxt "game_options"
+msgid "LOCAL and INTERNET use RyuLDN (local wireless play). Use INTERNET (WITHOUT RYULDN) for custom online services."
+msgstr "LOCAL et INTERNET utilisent RyuLDN (jeu local sans fil). Choisir INTERNET (SANS RYULDN) pour les services en ligne personnalisés."
